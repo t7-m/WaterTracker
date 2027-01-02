@@ -56,4 +56,4 @@ jobs:
           name: WaterTracker-APK
           path: ${{ env.PROJECT_DIR }}/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          
+        # Trigger build  
